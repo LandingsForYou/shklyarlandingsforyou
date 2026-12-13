@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://landingsforyou.com/sitemap.xml
